@@ -4,13 +4,15 @@ async function request(path, options = {}) {
   const url = `${API_BASE}${path}`;
   let response;
 
+  const headers = {
+    ...(options.body ? { "Content-Type": "application/json" } : {}),
+    ...(options.headers || {}),
+  };
+
   try {
     response = await fetch(url, {
-      headers: {
-        "Content-Type": "application/json",
-        ...(options.headers || {}),
-      },
       ...options,
+      headers,
     });
   } catch (err) {
     const error = new Error(

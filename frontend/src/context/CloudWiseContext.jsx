@@ -40,7 +40,9 @@ export function CloudWiseProvider({ children }) {
     try {
       const [cfg, hlth] = await Promise.all([
         api.getConfig(),
-        api.getHealth().catch(() => null),
+        api
+          .getHealth()
+          .catch(() => api.getHealth().catch(() => null)),
       ]);
       setConfig(cfg);
       setHealth(hlth);
