@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="520" fill="#f8fafc"/>
+  <rect x="16" y="16" width="928" height="488" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="16" y="16" width="928" height="68" rx="12" fill="#0f172a"/>
+  <rect x="16" y="64" width="928" height="20" fill="#0f172a"/>
+  <text x="44" y="48" fill="#ffffff" font-size="20" font-weight="700">CloudWise — Cloud Service Model &amp; Cost Advisor</text>
+  <text x="44" y="70" fill="#cbd5e1" font-size="12">ABES Engineering College · Cloud Hackathon 2026 · Problem 2 · Roll No: 2500320100881 · Zero-Cost Architecture</text>
+
+  <!-- Layer 1: User / Browser -->
+  <rect x="44" y="160" width="170" height="190" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="44" y="160" width="170" height="34" rx="10" fill="#e2e8f0"/>
+  <rect x="44" y="182" width="170" height="12" fill="#e2e8f0"/>
+  <text x="129" y="182" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">CLIENT LAYER</text>
+  <text x="129" y="222" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="600">User / Evaluator</text>
+  <text x="129" y="242" text-anchor="middle" fill="#475569" font-size="11">Desktop &amp; Mobile Browser</text>
+  <rect x="64" y="264" width="130" height="26" rx="5" fill="#eff4ff" stroke="#bfdbfe"/>
+  <text x="129" y="281" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="600">Interactive Dashboard</text>
+  <rect x="64" y="300" width="130" height="26" rx="5" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="129" y="317" text-anchor="middle" fill="#15803d" font-size="10.5" font-weight="600">Shareable /scenario/:id</text>
+
+  <!-- Arrow Client -> Frontend -->
+  <line x1="214" y1="255" x2="258" y2="255" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="236" y="246" text-anchor="middle" fill="#475569" font-size="9.5" font-weight="600">HTTPS</text>
+
+  <!-- Layer 2: Frontend (Vercel) -->
+  <rect x="260" y="128" width="205" height="254" rx="10" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8"/>
+  <rect x="260" y="128" width="205" height="36" rx="10" fill="#1e3a8a"/>
+  <rect x="260" y="152" width="205" height="12" fill="#1e3a8a"/>
+  <text x="362" y="151" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">FRONTEND · VERCEL HOBBY</text>
+  <text x="362" y="185" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="600">React + Vite + Tailwind + Recharts</text>
+  <text x="362" y="201" text-anchor="middle" fill="#16a34a" font-size="10" font-weight="600">PaaS / Static Edge Hosting (₹0 Free)</text>
+
+  <g font-size="11" fill="#334155">
+    <rect x="278" y="216" width="169" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="362" y="233" text-anchor="middle">Overview &amp; Service Advisor</text>
+    <rect x="278" y="248" width="169" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="362" y="265" text-anchor="middle">ABES Cloud Cost Calculator</text>
+    <rect x="278" y="280" width="169" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="362" y="297" text-anchor="middle">24h Auto-scaling Simulator</text>
+    <rect x="278" y="312" width="169" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="362" y="329" text-anchor="middle">Scenarios &amp; Side-by-Side</text>
+    <rect x="278" y="344" width="169" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="362" y="361" text-anchor="middle">How We Decide Rulebook</text>
+  </g>
+
+  <!-- Arrow Frontend -> Backend -->
+  <line x1="465" y1="255" x2="512" y2="255" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="488" y="242" text-anchor="middle" fill="#475569" font-size="9" font-weight="600">REST</text>
+  <text x="488" y="270" text-anchor="middle" fill="#475569" font-size="9">JSON/CORS</text>
+
+  <!-- Layer 3: Backend (Render) -->
+  <rect x="514" y="128" width="215" height="254" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="514" y="128" width="215" height="36" rx="10" fill="#0f172a"/>
+  <rect x="514" y="152" width="215" height="12" fill="#0f172a"/>
+  <text x="621" y="151" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">BACKEND · RENDER FREE</text>
+  <text x="621" y="185" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="600">Node.js + Express (Stateless API)</text>
+  <text x="621" y="201" text-anchor="middle" fill="#16a34a" font-size="10" font-weight="600">PaaS Web Service (750 hrs/mo Free)</text>
+
+  <g font-size="10.5" fill="#1e293b" font-family="monospace">
+    <rect x="530" y="216" width="183" height="24" rx="4" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="621" y="232" text-anchor="middle" fill="#15803d">GET  /health</text>
+    <rect x="530" y="246" width="183" height="24" rx="4" fill="#eff4ff" stroke="#bfdbfe"/>
+    <text x="621" y="262" text-anchor="middle" fill="#1e3a8a">GET  /api/config</text>
+    <rect x="530" y="276" width="183" height="24" rx="4" fill="#eff4ff" stroke="#bfdbfe"/>
+    <text x="621" y="292" text-anchor="middle" fill="#1e3a8a">POST /api/estimate</text>
+    <rect x="530" y="306" width="183" height="24" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="621" y="322" text-anchor="middle">CRUD /api/scenarios</text>
+  </g>
+  <rect x="530" y="338" width="183" height="32" rx="4" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="621" y="352" text-anchor="middle" fill="#92400e" font-size="9.5" font-weight="600">Single Config Source of Truth</text>
+  <text x="621" y="364" text-anchor="middle" fill="#92400e" font-size="9">cloudConfig.js + decisionRules.js</text>
+
+  <!-- Arrow Backend -> Database -->
+  <line x1="729" y1="255" x2="770" y2="255" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <text x="749" y="242" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">TLS</text>
+  <text x="749" y="270" text-anchor="middle" fill="#15803d" font-size="9">SQL</text>
+
+  <!-- Layer 4: Cloud Database -->
+  <rect x="772" y="160" width="144" height="190" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="772" y="160" width="144" height="34" rx="10" fill="#16a34a"/>
+  <rect x="772" y="182" width="144" height="12" fill="#16a34a"/>
+  <text x="844" y="182" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">CLOUD DATABASE</text>
+  <text x="844" y="220" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="700">Neon / Supabase</text>
+  <text x="844" y="238" text-anchor="middle" fill="#475569" font-size="11">PostgreSQL (Free)</text>
+  <text x="844" y="254" text-anchor="middle" fill="#16a34a" font-size="9.5" font-weight="600">Managed DBaaS / PaaS</text>
+  <rect x="788" y="272" width="112" height="58" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="844" y="290" text-anchor="middle" fill="#15803d" font-size="10" font-weight="700">Table: scenarios</text>
+  <text x="844" y="305" text-anchor="middle" fill="#334155" font-size="9">id, name, description</text>
+  <text x="844" y="319" text-anchor="middle" fill="#334155" font-size="9">workload, result (JSONB)</text>
+
+  <!-- Footer Strip: DevOps / Zero Cost -->
+  <rect x="44" y="416" width="872" height="64" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="64" y="442" fill="#0f172a" font-size="11.5" font-weight="700">Source Control &amp; CI/CD:</text>
+  <text x="206" y="442" fill="#334155" font-size="11.5">Public GitHub Repository (SaaS · ₹0) → Auto-deploy on push to Vercel (frontend) &amp; Render (backend)</text>
+  <text x="64" y="464" fill="#0f172a" font-size="11.5" font-weight="700">Security &amp; Statelessness:</text>
+  <text x="218" y="464" fill="#334155" font-size="11.5">No secrets in Git (.env.example only) · Strict CORS allowlist · Zero local disk/memory persistence · Env-var DB URL</text>
+</svg>
