@@ -1,0 +1,19 @@
+name: Keep Render Backend Alive
+
+on:
+  schedule:
+    # Runs every 14 minutes (Render free tier sleeps after 15 min idle)
+    # Pings ONLY /health so Neon Postgres compute hours are not wasted
+    - cron: "*/14 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ping backend /health endpoint
+        run: |
+          curl --fail --silent --show-error --max-time 60 \
+            https://cloudcomputing-project-d7s6.onrender.com/health
+          echo ""
