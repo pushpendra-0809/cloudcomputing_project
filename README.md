@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 - **Project name:** CloudWise — Cloud Service Model and Cost Advisor
-- **Student name:** _[Add your full name before submitting]_
+- **Student name:** Pushpendra Kumar Verma
 - **University roll number:** `2500320100881`
 - **Problem chosen:** Problem 2 — CloudWise
 - **Summary:** Recommends cloud models, compares ABES Cloud monthly costs, and simulates 24-hour auto-scaling.
@@ -172,8 +172,8 @@ npm run dev               # Runs on http://localhost:5173
 ---
 
 ## 7. Important Links
-- **Live Demo (Frontend):** _[Add Vercel URL after deployment]_
-- **Health Endpoint (Backend):** _[Add Render URL `/health` after deployment]_
+- **Live Demo (Frontend):** https://cloudcomputing-project-chi.vercel.app
+- **Health Endpoint (Backend):** https://cloudcomputing-project-d7s6.onrender.com/health
 - **GitHub Repository:** https://github.com/pushpendra-0809/cloudcomputing_project
 - **Demo Video (2–3 min):** _[Add unlisted YouTube / Google Drive link]_
 
