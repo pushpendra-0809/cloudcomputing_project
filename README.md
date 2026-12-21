@@ -182,4 +182,4 @@ npm run dev               # Runs on http://localhost:5173
 ## 8. Declaration
 This project is my own individual work completed during the 48-hour Cloud Hackathon 2026 for Fundamental Cloud Computing (25VA302). I can explain every file, calculation, and design decision in this repository.
 
-**AI tools used and what for:** _[Declare any AI tools used during development]_
+**AI tools used and what for:** AntiGravity : Helium Model
